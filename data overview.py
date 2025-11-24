@@ -165,8 +165,7 @@ for i, (v_pct, b_pct) in enumerate(zip(value_pcts, blank_pcts)):
 ax.yaxis.grid(True, linestyle='--', alpha=0.3)
 ax.set_axisbelow(True)
 plt.tight_layout()
-plt.savefig('/mnt/user-data/outputs/data_completeness.png', dpi=300, bbox_inches='tight')
-plt.close()
+plt.show()
 
 # ============================================================================
 # PRINT RESULTS
@@ -263,6 +262,3 @@ for level in ["level0Name", "level1Name", "level2Name", "level3Name"]:
     total_with_level = has_lat + no_lat
     pct_missing = (no_lat / total_with_level * 100) if total_with_level > 0 else 0
     print(f"{level:<15} {has_lat:<15,} {no_lat:<15,} {pct_missing:<20.2f} {blank:<15,}")
-
-print("=" * 90)
-print(f"\n✓ Analysis complete! Chart saved to /mnt/user-data/outputs/data_completeness.png")
