@@ -1,16 +1,15 @@
-# This is a sample Python script.
+file_path = "0005320-251120083545085/occurrence.txt"
 
-# Press Shift+F10 to execute it or replace it with your code.
-# Press Double Shift to search everywhere for classes, files, tool windows, actions, and settings.
+with open(file_path, "r", encoding="utf-8") as f:
+    # Print header
+    header = f.readline().rstrip("\n").split("\t")
+    print(" | ".join(header))
+    print("-" * 100)
 
-
-def print_hi(name):
-    # Use a breakpoint in the code line below to debug your script.
-    print(f'Hi, {name}')  # Press Ctrl+F8 to toggle the breakpoint.
-
-
-# Press the green button in the gutter to run the script.
-if __name__ == '__main__':
-    print_hi('PyCharm')
-
-# See PyCharm help at https://www.jetbrains.com/help/pycharm/
+    # Print first 20 rows
+    for i in range(20):
+        line = f.readline()
+        if not line:
+            break
+        fields = line.rstrip("\n").split("\t")
+        print(" | ".join(fields))
