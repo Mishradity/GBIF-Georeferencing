@@ -11,9 +11,13 @@
 
 
 **Steps 3 - 8:**
+
 Use the following configuration:
 
 import pandas as pd
+
 df = pd.read_csv('cleaned_data.csv', lowmemory=False)
+
+
 
 Use columns: 
