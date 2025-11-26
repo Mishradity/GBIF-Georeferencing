@@ -1,24 +1,39 @@
-| Step Number | Step Name | Step .py File | Person Assigned | Components | Locality String Example | Package Dependencies |
-|-------------|-----------|----------------|------------------|------------|---------|------------------------|
-| 1 | Data Import | clean.py | Alex |  | Mnt. Robson in BC, Canada. |  |
-| 2 | Data Cleaning | clean.py | Alex |  | mnt robson in bc, canada |  |
-| 3 | Save to .csv | clean.py | Alex |  | mnt robson in bc, canada |  |
-| 4 | Text Parsing | parsing.py | JayJay |  | mnt robson bc canada |  |
-| 5 | GADM Level Check | gadm_check.py |  |  | mnt robson bc canada |  |
-| 6 | String Matching | string_matching.py | Vicky |  | mnt robson bc canada |  |
-| 7 | Geoparsing | geoparsing.py | J + K |  | < mnt robson > < bc > < canada > |  |
-| 8 | Dispatch to LLM | llm.py | J + K |  |  |  |
+# GBIF Georeferencing Project
 
+This repository contains tools and scripts for improving the georeferencing of GBIF occurrence records.  
+It is part of an effort to clean, parse, validate, and enhance locality information in biodiversity datasets.
 
-**Steps 3 - 8:**
+## 📌 Project Aim
+The goal of this project is to:
+- Clean and standardize text locality fields  
+- Validate geospatial information  
+- Perform geocoding / geoparsing  
+- Improve occurrence data quality before ingestion or analysis  
 
-Use the following configuration:
+## 📄 Background Resources
+For full details on GBIF occurrence download columns, see the official documentation:  
+➡️ https://www.gbif.org/data/occurrence
 
+## 👥 Team
+This project is maintained by contributors working on georeferencing workflows (Alex, JayJay, Vicky, J + K, etc.)
 
-    import pandas as pd
+## 🤝 How to Contribute
+We welcome contributions!  
+You can help by:
+- Reporting issues  
+- Improving documentation  
+- Submitting pull requests  
+- Enhancing geospatial workflows  
 
-    df = pd.read_csv('cleaned_data.csv', lowmemory=False)
+If you're new, check issues labeled **good first issue**.
 
+## 🐞 Reporting Problems
+Open an Issue and clearly describe:
+1. The problem  
+2. Steps to reproduce  
+3. Expected vs actual behavior  
 
+---
 
-Use columns: 
+# ⚙️ Workflow Steps
+
